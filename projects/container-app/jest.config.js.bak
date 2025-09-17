@@ -1,0 +1,35 @@
+﻿/** projects/container-app/jest.config.js - project-level Jest config */
+module.exports = {
+  preset: 'ts-jest',
+  testEnvironment: 'jsdom',
+  rootDir: '.',
+  setupFilesAfterEnv: ['<rootDir>/src/setup-jest.ts'],
+
+  transform: {
+    '^.+\\.(ts|js|mjs|html)$': [
+      'ts-jest',
+      {
+        tsconfig: '<rootDir>/tsconfig.spec.json',
+        useESM: false
+      }
+    ]
+  },
+
+  testMatch: ['**/+(*.)+(spec|test).+(ts|js)?(x)'],
+  moduleFileExtensions: ['ts', 'js', 'mjs', 'html', 'json'],
+
+  moduleNameMapper: {
+    '\\.(css|scss|sass|less)$': 'identity-obj-proxy'
+  },
+
+  // Transform @angular, rxjs, zone.js, tslib, etc. Do not ignore them.
+  transformIgnorePatterns: [
+    '\\\\node_modules\\\\(?!(@angular|rxjs|zone\\.js|tslib)\\\\)'
+  ],
+
+  // Ensure Jest can resolve workspace root node_modules when running per-project
+  moduleDirectories: ['node_modules', '<rootDir>/../../node_modules'],
+
+  collectCoverage: true,
+  coverageDirectory: '<rootDir>/coverage'
+};

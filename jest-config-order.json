@@ -1,0 +1,166 @@
+{
+  "configs": [
+    {
+      "automock": false,
+      "cache": true,
+      "cacheDirectory": "C:\\Users\\Mahesh.D\\AppData\\Local\\Temp\\jest",
+      "clearMocks": false,
+      "collectCoverageFrom": [],
+      "coverageDirectory": "C:\\Users\\Mahesh.D\\microui-workspace\\projects\\container-app\\coverage",
+      "coveragePathIgnorePatterns": [
+        "\\\\node_modules\\\\"
+      ],
+      "coverageReporters": [
+        "json",
+        "text",
+        "lcov",
+        "clover"
+      ],
+      "cwd": "C:\\Users\\Mahesh.D\\microui-workspace",
+      "detectLeaks": false,
+      "detectOpenHandles": false,
+      "errorOnDeprecated": false,
+      "extensionsToTreatAsEsm": [],
+      "fakeTimers": {
+        "enableGlobally": false
+      },
+      "forceCoverageMatch": [],
+      "globals": {},
+      "haste": {
+        "computeSha1": false,
+        "enableSymlinks": false,
+        "forceNodeFilesystemAPI": true,
+        "throwOnModuleCollision": false
+      },
+      "id": "354622bcd96b51b836c332e295fba4ff",
+      "injectGlobals": true,
+      "moduleDirectories": [
+        "node_modules",
+        "C:/Users/Mahesh.D/microui-workspace/node_modules"
+      ],
+      "moduleFileExtensions": [
+        "ts",
+        "js",
+        "mjs",
+        "html",
+        "json"
+      ],
+      "moduleNameMapper": [
+        [
+          "\\.(css|scss|sass|less)$",
+          "identity-obj-proxy"
+        ]
+      ],
+      "modulePathIgnorePatterns": [],
+      "openHandlesTimeout": 1000,
+      "prettierPath": "prettier",
+      "resetMocks": false,
+      "resetModules": false,
+      "restoreMocks": false,
+      "rootDir": "C:\\Users\\Mahesh.D\\microui-workspace\\projects\\container-app",
+      "roots": [
+        "C:\\Users\\Mahesh.D\\microui-workspace\\projects\\container-app"
+      ],
+      "runner": "C:\\Users\\Mahesh.D\\microui-workspace\\node_modules\\jest-runner\\build\\index.js",
+      "sandboxInjectedGlobals": [],
+      "setupFiles": [],
+      "setupFilesAfterEnv": [
+        "C:\\Users\\Mahesh.D\\microui-workspace\\projects\\container-app\\src\\setup-jest.ts"
+      ],
+      "skipFilter": false,
+      "slowTestThreshold": 5,
+      "snapshotFormat": {
+        "escapeString": false,
+        "printBasicPrototype": false
+      },
+      "snapshotSerializers": [],
+      "testEnvironment": "C:\\Users\\Mahesh.D\\microui-workspace\\node_modules\\jest-environment-jsdom\\build\\index.js",
+      "testEnvironmentOptions": {},
+      "testLocationInResults": false,
+      "testMatch": [
+        "**/+(*.)+(spec|test).+(ts|js)?(x)"
+      ],
+      "testPathIgnorePatterns": [
+        "\\\\node_modules\\\\"
+      ],
+      "testRegex": [],
+      "testRunner": "C:\\Users\\Mahesh.D\\microui-workspace\\node_modules\\jest-circus\\build\\runner.js",
+      "transform": [
+        [
+          "^.+\\.(ts|js|mjs|html)$",
+          "C:\\Users\\Mahesh.D\\microui-workspace\\node_modules\\ts-jest\\dist\\index.js",
+          {
+            "tsconfig": "<rootDir>/tsconfig.spec.json",
+            "useESM": false
+          }
+        ],
+        [
+          "^.+\\.tsx?$",
+          "C:\\Users\\Mahesh.D\\microui-workspace\\node_modules\\ts-jest\\dist\\index.js",
+          {}
+        ]
+      ],
+      "transformIgnorePatterns": [
+        "\\\\node_modules\\\\(?!(@angular|rxjs|zone\\.js)\\\\)"
+      ],
+      "waitForUnhandledRejections": false,
+      "watchPathIgnorePatterns": []
+    }
+  ],
+  "globalConfig": {
+    "bail": 0,
+    "changedFilesWithAncestor": false,
+    "ci": false,
+    "collectCoverage": true,
+    "collectCoverageFrom": [],
+    "coverageDirectory": "C:\\Users\\Mahesh.D\\microui-workspace\\projects\\container-app\\coverage",
+    "coverageProvider": "babel",
+    "coverageReporters": [
+      "json",
+      "text",
+      "lcov",
+      "clover"
+    ],
+    "detectLeaks": false,
+    "detectOpenHandles": false,
+    "errorOnDeprecated": false,
+    "expand": false,
+    "findRelatedTests": false,
+    "forceExit": false,
+    "json": false,
+    "lastCommit": false,
+    "listTests": false,
+    "logHeapUsage": false,
+    "maxConcurrency": 5,
+    "maxWorkers": 7,
+    "noStackTrace": false,
+    "nonFlagArgs": [],
+    "notify": false,
+    "notifyMode": "failure-change",
+    "onlyChanged": false,
+    "onlyFailures": false,
+    "openHandlesTimeout": 1000,
+    "passWithNoTests": false,
+    "projects": [],
+    "rootDir": "C:\\Users\\Mahesh.D\\microui-workspace\\projects\\container-app",
+    "runInBand": false,
+    "runTestsByPath": false,
+    "seed": -1845440392,
+    "skipFilter": false,
+    "snapshotFormat": {
+      "escapeString": false,
+      "printBasicPrototype": false
+    },
+    "testFailureExitCode": 1,
+    "testPathPatterns": [],
+    "testSequencer": "C:\\Users\\Mahesh.D\\microui-workspace\\node_modules\\@jest\\test-sequencer\\build\\index.js",
+    "updateSnapshot": "new",
+    "useStderr": false,
+    "waitForUnhandledRejections": false,
+    "watch": false,
+    "watchAll": false,
+    "watchman": true,
+    "workerThreads": false
+  },
+  "version": "30.1.2"
+}

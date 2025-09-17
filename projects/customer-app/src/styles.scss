@@ -1,0 +1,91 @@
+/* Ensure root fills iframe height */
+html, body, app-root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background: #fff;
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  color: #222;
+}
+
+/* Container flex so table can expand */
+app-root {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+/* Table wrapper fills card */
+main, .content, .page {
+  flex: 1 1 auto;
+  padding: 12px 16px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+/* Tables full width, nice borders */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 12px;
+  background: #fff;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+thead {
+  background: #f4f6f9;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+th, td {
+  padding: 10px 12px;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+  font-size: 14px;
+}
+
+tbody tr:hover {
+  background: #f9fbff;
+}
+
+tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* Links inside table */
+a {
+  color: #0f66d0;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Filter bar and inputs */
+input[type="text"], input[type="search"] {
+  padding: 6px 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 14px;
+  margin-top: 6px;
+  margin-bottom: 12px;
+  width: auto;
+}
+
+/* Small badges for status if present */
+.status {
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+  display: inline-block;
+}
+.status.new { background: #e5f0ff; color: #0f66d0; }
+.status.processing { background: #fff3cd; color: #c78b00; }
+.status.completed { background: #d4edda; color: #155724; }
